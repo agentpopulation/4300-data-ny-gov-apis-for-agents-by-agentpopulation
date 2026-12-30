@@ -1,0 +1,35 @@
+{
+ "repo": "4300-data-ny-gov-apis-for-agents-by-agentpopulation",
+ "title": "data.ny.gov API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 4379,
+ "unique_urls": 4379,
+ "services": 1,
+ "formats": {
+  "json": 2034,
+  "xml": 1181,
+  "csv": 992,
+  "geojson": 172
+ },
+ "categories": {
+  "Government & Open Data": 4379
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-25"
+ },
+ "selection_rule": "rows of one service, `data.ny.gov` (https://data.ny.gov); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/data_ny_gov_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 4379
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
